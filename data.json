@@ -1,749 +1,733 @@
 {
-  "lastUpdated": "2026-11-23 11:40 HKT",
+  "lastUpdated": "2026-12-09 10:44 HKT",
   "houses": [
     {
       "name": "House of Fantasy",
-      "score": 200,
+      "score": 220,
       "color": "#8b5cf6"
     },
     {
       "name": "House of Adventure",
-      "score": 133,
+      "score": 138,
       "color": "#f59e0b"
     },
     {
       "name": "House of Grizzly Gulch",
-      "score": 71,
+      "score": 81,
       "color": "#10b981"
     },
     {
       "name": "House of Mystic Point",
-      "score": 47,
+      "score": 62,
       "color": "#ec4899"
     },
     {
       "name": "House of Frozen",
-      "score": 167,
+      "score": 177,
       "color": "#38bdf8"
     },
     {
       "name": "House of Main Street",
-      "score": 101,
+      "score": 106,
       "color": "#ef4444"
     },
     {
       "name": "House of Tomorrow",
-      "score": 61,
+      "score": 73,
       "color": "#6366f1"
     },
     {
       "name": "House of Toystory",
-      "score": 104,
+      "score": 109,
       "color": "#84cc16"
     }
   ],
   "recentSubmissions": [
     {
-      "house": "House of Frozen",
-      "points": 10,
-      "activity": "Halloween Happy Hour",
-      "by": "Rosa Ip",
-      "date": "2026-10-30"
+      "house": "House of Tomorrow",
+      "points": 5,
+      "activity": "Christmas Goods House Battle! ",
+      "by": "Kay Lai"
     },
     {
-      "house": "House of Frozen",
-      "points": 10,
-      "activity": "Halloween connect activity",
-      "by": "Rosa Ip",
-      "date": "2026-10-22"
+      "house": "House of Tomorrow",
+      "points": 5,
+      "activity": "Halloween HH Prepping! ",
+      "by": "Kay Lai"
     },
     {
-      "house": "House of Fantasy",
-      "points": 10,
-      "activity": "Halloween x Ella Cheng’s 25th anniversary",
-      "by": "Nelson Wong",
-      "date": "2026-10-30"
+      "house": "House of Tomorrow",
+      "points": 2,
+      "activity": "Halloween Happy Hour shopping",
+      "by": "Kay Lai"
     },
     {
       "house": "House of Toystory",
-      "points": 10,
-      "activity": "house battle 3rd - 10 points",
-      "by": "Tiffany Tsang",
-      "date": "2026-10-22"
-    },
-    {
-      "house": "House of Fantasy",
-      "points": 15,
-      "activity": "house battle 2nd - 15 points",
-      "by": "Tiffany Tsang",
-      "date": "2026-10-22"
+      "points": 5,
+      "activity": "Final House Battle -Christmas Theme",
+      "by": "Peony Ma"
     },
     {
       "house": "House of Mystic Point",
       "points": 5,
-      "activity": "House battle 4th- 5 points",
-      "by": "Tiffany Tsang",
-      "date": "2026-10-22"
+      "activity": "Photo at FAS+ Friday",
+      "by": "John Tang"
+    },
+    {
+      "house": "House of Mystic Point",
+      "points": 5,
+      "activity": "Group photo at tower house battle",
+      "by": "John Tang"
     }
   ],
   "allSubmissions": [
     {
+      "house": "House of Tomorrow",
+      "points": 5,
+      "activity": "Christmas Goods House Battle! ",
+      "by": "Kay Lai"
+    },
+    {
+      "house": "House of Tomorrow",
+      "points": 5,
+      "activity": "Halloween HH Prepping! ",
+      "by": "Kay Lai"
+    },
+    {
+      "house": "House of Tomorrow",
+      "points": 2,
+      "activity": "Halloween Happy Hour shopping",
+      "by": "Kay Lai"
+    },
+    {
+      "house": "House of Toystory",
+      "points": 5,
+      "activity": "Final House Battle -Christmas Theme",
+      "by": "Peony Ma"
+    },
+    {
+      "house": "House of Mystic Point",
+      "points": 5,
+      "activity": "Photo at FAS+ Friday",
+      "by": "John Tang"
+    },
+    {
+      "house": "House of Mystic Point",
+      "points": 5,
+      "activity": "Group photo at tower house battle",
+      "by": "John Tang"
+    },
+    {
+      "house": "House of Adventure",
+      "points": 5,
+      "activity": "Christmas battle ",
+      "by": "Tiffany Y. Tsang"
+    },
+    {
+      "house": "House of Main Street",
+      "points": 5,
+      "activity": "Xmas Battle in Xmas theme ",
+      "by": "Alvin Yuen"
+    },
+    {
+      "house": "House of Mystic Point",
+      "points": 5,
+      "activity": "Group photo at final house battle",
+      "by": "John Tang"
+    },
+    {
+      "house": "House of Frozen",
+      "points": 5,
+      "activity": "Xmas themed group photo",
+      "by": "Rosa Ip"
+    },
+    {
+      "house": "House of Frozen",
+      "points": 5,
+      "activity": "House Battle",
+      "by": "Rosa Ip"
+    },
+    {
+      "house": "House of Grizzly Gulch",
+      "points": 10,
+      "activity": "X'Mas",
+      "by": "Iris Lei"
+    },
+    {
+      "house": "House of Fantasy",
+      "points": 10,
+      "activity": "House Battle - Christmas edition",
+      "by": "Nelson Y. Wong"
+    },
+    {
+      "house": "House of Fantasy",
+      "points": 10,
+      "activity": "Christmas themed group photo",
+      "by": "Nelson Y. Wong"
+    },
+    {
       "house": "House of Frozen",
       "points": 10,
       "activity": "Halloween Happy Hour",
-      "by": "Rosa Ip",
-      "date": "2026-10-30"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 10,
       "activity": "Halloween connect activity",
-      "by": "Rosa Ip",
-      "date": "2026-10-22"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Fantasy",
       "points": 10,
       "activity": "Halloween x Ella Cheng’s 25th anniversary",
-      "by": "Nelson Wong",
-      "date": "2026-10-30"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Toystory",
       "points": 10,
       "activity": "house battle 3rd - 10 points",
-      "by": "Tiffany Tsang",
-      "date": "2026-10-22"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Fantasy",
       "points": 15,
       "activity": "house battle 2nd - 15 points",
-      "by": "Tiffany Tsang",
-      "date": "2026-10-22"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Mystic Point",
       "points": 5,
-      "activity": "House battle 4th- 5 points",
-      "by": "Tiffany Tsang",
-      "date": "2026-10-22"
+      "activity": "House battle 4th- 5 points ",
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Main Street",
       "points": 5,
       "activity": "House Battle 4th - 5 points",
-      "by": "Tiffany Tsang",
-      "date": "2026-10-22"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Adventure",
       "points": 20,
       "activity": "house battle 1st -20 points",
-      "by": "Tiffany Tsang",
-      "date": "2026-10-22"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Fantasy",
       "points": 5,
       "activity": "House of Battle Team Lunch",
-      "by": "Nelson Wong",
-      "date": "2026-10-22"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Adventure",
       "points": 10,
       "activity": "halloween deco lunch",
-      "by": "Tiffany Tsang",
-      "date": "2026-09-14"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Main Street",
       "points": 5,
       "activity": "Puzzle Time with Pixar theme",
-      "by": "Alvin Yuen",
-      "date": "2026-07-15"
+      "by": "Alvin Yuen"
     },
     {
       "house": "House of Mystic Point",
       "points": 5,
       "activity": "World Cup Prediction - enrollment point",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-20"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Frozen",
       "points": 20,
       "activity": "World Cup Prediction - two correct finalist + correct result",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-20"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Toystory",
       "points": 5,
       "activity": "World Cup Prediction - enrollment point",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-20"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Grizzly Gulch",
       "points": 10,
-      "activity": "World Cup Prediction - one correct finalist",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-20"
+      "activity": "World Cup Prediction - one correct finalist ",
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Tomorrow",
       "points": 5,
       "activity": "World Cup Prediction - enrollment point",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-20"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Adventure",
       "points": 20,
       "activity": "World Cup Prediction - two correct finalist + correct result",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-20"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Fantasy",
       "points": 10,
       "activity": "World Cup Prediction - one correct finalist",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-20"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Main Street",
       "points": 10,
       "activity": "World Cup Prediction - one correct finalist",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-20"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Toystory",
       "points": 2,
       "activity": "Laughter Mission",
-      "by": "Cilla Chung",
-      "date": "2026-07-23"
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Fantasy",
       "points": 5,
       "activity": "Monsters, Inc. Laughter Mission",
-      "by": "Nelson Wong",
-      "date": "2026-07-23"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Fantasy",
       "points": 5,
       "activity": "Herbal tea time in Pixar theme",
-      "by": "Nelson Wong",
-      "date": "2026-07-23"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Fantasy",
       "points": 10,
       "activity": "Photo with ambasssdor in Pixar theme",
-      "by": "Nelson Wong",
-      "date": "2026-07-23"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Toystory",
       "points": 2,
       "activity": "Goodbye Daniel",
-      "by": "Cilla Chung",
-      "date": "2026-07-17"
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Toystory",
       "points": 5,
       "activity": "House Battle",
-      "by": "Cilla Chung",
-      "date": "2026-07-15"
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Fantasy",
       "points": 5,
       "activity": "House Battle - Pixar Pizzle Time",
-      "by": "Nelson Wong",
-      "date": "2026-07-15"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Grizzly Gulch",
       "points": 5,
       "activity": "Pixar Puzzle",
-      "by": "Ken Ng",
-      "date": "2026-07-15"
+      "by": "Ken Ng"
     },
     {
       "house": "House of Adventure",
       "points": 5,
       "activity": "House Battle 4th",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-15"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Frozen",
       "points": 10,
       "activity": "House Battle 3rd",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-15"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Fantasy",
       "points": 15,
       "activity": "House Battle 2nd",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-15"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Main Street",
       "points": 20,
-      "activity": "House Battle 1st",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-15"
+      "activity": "House Battle 1st ",
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Adventure",
       "points": 5,
       "activity": "Pixar puzzle together",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-15"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Frozen",
       "points": 5,
       "activity": "Lunch with Pixar outfits",
-      "by": "Rosa Ip",
-      "date": "2026-07-15"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 5,
       "activity": "House Battle with Pixar buddies",
-      "by": "Rosa Ip",
-      "date": "2026-07-15"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Fantasy",
       "points": 10,
       "activity": "Pixar themed dress up photo",
-      "by": "Nelson Wong",
-      "date": "2026-07-14"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Fantasy",
       "points": 10,
       "activity": "Pixar Trivia Game Time",
-      "by": "Nelson Wong",
-      "date": "2026-07-14"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Adventure",
       "points": 7,
-      "activity": "pixar art with executives",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-10"
+      "activity": "pixar art with executives ",
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Adventure",
       "points": 7,
       "activity": "dress up Pixar theme in town hall",
-      "by": "Tiffany Tsang",
-      "date": "2026-07-09"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Frozen",
       "points": 7,
       "activity": "FAS+ DV with PIXAR art",
-      "by": "Rosa Ip",
-      "date": "2026-07-10"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 10,
       "activity": "Pixar Townhall",
-      "by": "Rosa Ip",
-      "date": "2026-07-09"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 7,
       "activity": "Pixar Artwork",
-      "by": "Rosa Ip",
-      "date": "2026-07-02"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Grizzly Gulch",
       "points": 15,
       "activity": "DV Event",
-      "by": "Ken Ng",
-      "date": "2026-07-10"
+      "by": "Ken Ng"
     },
     {
       "house": "House of Fantasy",
       "points": 15,
       "activity": "Pixar themed FAS+ townhall",
-      "by": "Nelson Wong",
-      "date": "2026-07-10"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Fantasy",
       "points": 10,
-      "activity": "DV event with Pixar mural",
-      "by": "Nelson Wong",
-      "date": "2026-07-11"
+      "activity": "DV event with Pixar mural ",
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Adventure",
       "points": 5,
       "activity": "20A lunch",
-      "by": "Tiffany Tsang",
-      "date": "2026-06-03"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Toystory",
       "points": 10,
       "activity": "$1 lucky draw happy moment in 20sec",
-      "by": "Chung Cilla",
-      "date": "2026-06-30"
+      "by": "Chung Cilla"
     },
     {
       "house": "House of Toystory",
       "points": 15,
-      "activity": "KFC = Konnie Fas+ Celebration",
-      "by": "Cilla Chung",
-      "date": "2026-06-30"
+      "activity": "KFC = Konnie Fas+ Celebration ",
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Fantasy",
       "points": 2,
-      "activity": "20 mins World Cup Highlights",
-      "by": "Nelson Wong",
-      "date": "2026-06-30"
+      "activity": "20 mins World Cup Highlights ",
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Frozen",
       "points": 5,
       "activity": "20mins World Cup review",
-      "by": "Rosa Ip",
-      "date": "2026-06-30"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 7,
       "activity": "20sec chat with Marilynn",
-      "by": "Rosa Ip",
-      "date": "2026-06-26"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Tomorrow",
       "points": 7,
       "activity": "20 min painting!",
-      "by": "Kay Lai",
-      "date": "2026-06-18"
+      "by": "Kay Lai"
     },
     {
       "house": "House of Tomorrow",
       "points": 5,
       "activity": "20 card games!",
-      "by": "Kay Lai",
-      "date": "2026-06-26"
+      "by": "Kay Lai"
     },
     {
       "house": "House of Tomorrow",
       "points": 5,
       "activity": "20 min lunch",
-      "by": "Kay Lai",
-      "date": "2026-06-25"
+      "by": "Kay Lai"
     },
     {
       "house": "House of Main Street",
       "points": 10,
-      "activity": "20 days of World Cup activity (Set up the group and pick the choices 1 day before the world cup started, and it's 20 days on the 30th Jun, which is the deadline of theme 20 activity)",
-      "by": "Alvin Yuen",
-      "date": "2026-06-30"
+      "activity": "20 days of World Cup activity (Set up the group and pick the choices 1 day before the world cup started, and it's 20 days on the 30th Jun, which is the deadline of theme 20 activity) ",
+      "by": "Alvin Yuen"
     },
     {
       "house": "House of Adventure",
       "points": 5,
-      "activity": "20 seconds of exercise",
-      "by": "Tiffany Tsang",
-      "date": "2026-06-29"
+      "activity": "20 seconds of exercise ",
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Frozen",
       "points": 7,
-      "activity": "20 sec quick chat with Josephine",
-      "by": "Rosa Ip",
-      "date": "2026-06-24"
+      "activity": "20 sec quick chat with Josephine ",
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 2,
       "activity": "20mins career talk",
-      "by": "Rosa Ip",
-      "date": "2026-06-23"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 5,
       "activity": "20 mins lunch with connect team",
-      "by": "Rosa Ip",
-      "date": "2026-06-23"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 10,
       "activity": "20 mins lunch talk with Gil",
-      "by": "Rosa Ip",
-      "date": "2026-06-23"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 7,
       "activity": "20 sec chat with Gil",
-      "by": "Rosa Ip",
-      "date": "2026-06-18"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Toystory",
       "points": 7,
       "activity": "Support Simon during Backstage Market 20 Sec",
-      "by": "Cilla Chung",
-      "date": "2026-06-24"
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Fantasy",
       "points": 5,
-      "activity": "20mins Lorcana Trial out",
-      "by": "Nelson Wong",
-      "date": "2026-06-23"
+      "activity": "20mins Lorcana Trial out ",
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Fantasy",
       "points": 5,
-      "activity": "20mins Lorcana learning",
-      "by": "Nelson Wong",
-      "date": "2026-06-23"
+      "activity": "20mins Lorcana learning ",
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Frozen",
       "points": 2,
       "activity": "20 mins Happy Hour",
-      "by": "Rosa Ip",
-      "date": "2026-06-18"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 7,
       "activity": "20 mins artwork",
-      "by": "Rosa Ip",
-      "date": "2026-06-18"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Toystory",
       "points": 7,
       "activity": "Meet up executives - 20 seconds",
-      "by": "Cilla Chung",
-      "date": "2026-06-05"
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Toystory",
       "points": 5,
       "activity": "20 stickers collection",
-      "by": "Cilla Chung",
-      "date": "2026-06-16"
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Toystory",
       "points": 5,
       "activity": "The Infinity with 20",
-      "by": "Cilla Chung",
-      "date": "2026-06-16"
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Toystory",
       "points": 5,
       "activity": "20 Broccoli",
-      "by": "Cilla Chung",
-      "date": "2026-06-16"
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Toystory",
       "points": 5,
       "activity": "CM CocaCola",
-      "by": "Cilla Chung",
-      "date": "2026-06-05"
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Toystory",
       "points": 10,
       "activity": "20th Magical Party of All",
-      "by": "Cilla Chung",
-      "date": "2026-06-05"
+      "by": "Cilla Chung"
     },
     {
       "house": "House of Tomorrow",
       "points": 10,
       "activity": "International Yoga Day in 20A Colors",
-      "by": "Kay Lai",
-      "date": "2026-05-26"
+      "by": "Kay Lai"
     },
     {
       "house": "House of Tomorrow",
       "points": 15,
       "activity": "20A Cast Party!",
-      "by": "Kay Lai",
-      "date": "2026-06-04"
+      "by": "Kay Lai"
     },
     {
       "house": "House of Frozen",
       "points": 2,
       "activity": "20 mins artwork",
-      "by": "Rosa Ip",
-      "date": "2026-06-08"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Main Street",
       "points": 2,
       "activity": "MS - 20 min wait time",
-      "by": "Alvin Yuen",
-      "date": "2026-06-04"
+      "by": "Alvin Yuen"
     },
     {
       "house": "House of Main Street",
       "points": 10,
       "activity": "MS - Lunch in 20A Theme",
-      "by": "Alvin Yuen",
-      "date": "2026-06-04"
+      "by": "Alvin Yuen"
     },
     {
       "house": "House of Main Street",
       "points": 10,
       "activity": "MS - 20A snacks after game",
-      "by": "Alvin Yuen",
-      "date": "2026-06-04"
+      "by": "Alvin Yuen"
     },
     {
       "house": "House of Main Street",
       "points": 15,
       "activity": "MS - 20A Ice-cream with Simon",
-      "by": "Alvin Yuen",
-      "date": "2026-06-04"
+      "by": "Alvin Yuen"
     },
     {
       "house": "House of Mystic Point",
       "points": 10,
       "activity": "20mins walk",
-      "by": "John Tang",
-      "date": "2026-06-02"
+      "by": "John Tang"
     },
     {
       "house": "House of Mystic Point",
       "points": 10,
-      "activity": "Draw something together for 20mins",
-      "by": "John Tang",
-      "date": "2026-06-02"
+      "activity": "Draw something together for 20mins ",
+      "by": "John Tang"
     },
     {
       "house": "House of Mystic Point",
       "points": 5,
       "activity": "Made 20 with chicken wings bone and food cover",
-      "by": "John Tang",
-      "date": "2026-06-02"
+      "by": "John Tang"
     },
     {
       "house": "House of Grizzly Gulch",
       "points": 10,
       "activity": "20A Lucky Draw",
-      "by": "Ken Ng",
-      "date": "2026-06-04"
+      "by": "Ken Ng"
     },
     {
       "house": "House of Grizzly Gulch",
       "points": 10,
       "activity": "20A Ice Cream",
-      "by": "Ken Ng",
-      "date": "2026-06-04"
+      "by": "Ken Ng"
     },
     {
       "house": "House of Grizzly Gulch",
       "points": 10,
       "activity": "20A Photo Booth",
-      "by": "Ken Ng",
-      "date": "2026-06-04"
+      "by": "Ken Ng"
     },
     {
       "house": "House of Fantasy",
       "points": 5,
       "activity": "20A Photo Opp Moment",
-      "by": "Nelson Wong",
-      "date": "2026-06-04"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Fantasy",
       "points": 15,
       "activity": "20mins gelato moment",
-      "by": "Nelson Wong",
-      "date": "2026-06-04"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Fantasy",
       "points": 10,
       "activity": "20A Character M&G",
-      "by": "Nelson Wong",
-      "date": "2026-06-04"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Fantasy",
       "points": 10,
       "activity": "20mins Chit Chat",
-      "by": "Nelson Wong",
-      "date": "2026-06-04"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Fantasy",
       "points": 10,
       "activity": "20mins lunch",
-      "by": "Nelson Wong",
-      "date": "2026-06-04"
+      "by": "Nelson Wong"
     },
     {
       "house": "House of Frozen",
       "points": 5,
-      "activity": "20 mins exercise",
-      "by": "Rosa Ip",
-      "date": "2026-06-04"
+      "activity": "20 mins exercise ",
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 5,
       "activity": "Eat 20 fishballs",
-      "by": "Rosa Ip",
-      "date": "2026-06-04"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 5,
       "activity": "20mins visit to cast event",
-      "by": "Rosa Ip",
-      "date": "2026-06-04"
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Frozen",
       "points": 5,
-      "activity": "Photo with 20A Daisy",
-      "by": "Rosa Ip",
-      "date": "2026-06-04"
+      "activity": "Photo with 20A Daisy ",
+      "by": "Rosa Ip"
     },
     {
       "house": "House of Adventure",
       "points": 10,
       "activity": "photo with 20a elements",
-      "by": "Tiffany Tsang",
-      "date": "2026-06-03"
+      "by": "Tiffany Tsang"
     },
     {
       "house": "House of Adventure",
